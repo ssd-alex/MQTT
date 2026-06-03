@@ -1,0 +1,204 @@
+[2026-06-03 10:17:54] [ERROR VALIDACIÓN] Cámara: CAM-01 | Detalle: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-01', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing | Payload: {"sensor_id": "CAM-01", "timestamp": 1780499923.3184738, "valor": 6.65, "unidad": "Celsius"}
+[2026-06-03 10:17:54] [ERROR VALIDACIÓN] Cámara: CAM-02 | Detalle: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-02', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing | Payload: {"sensor_id": "CAM-02", "timestamp": 1780499923.4988377, "valor": 1.85, "unidad": "Celsius"}
+[2026-06-03 10:17:54] [ERROR VALIDACIÓN] Cámara: 102 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR_ALTA_HUMEDAD', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 102, "timestamp": 1780499884.3531575, "valor": "ERROR_SENSOR_ALTA_HUMEDAD", "unidad": "Celsius"}
+[2026-06-03 10:17:55] [ERROR VALIDACIÓN] Cámara: 1 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 1, "timestamp": 1780499923.299322, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:17:56] [ERROR VALIDACIÓN] Cámara: CAM-01 | Detalle: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-01', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing | Payload: {"sensor_id": "CAM-01", "timestamp": 1780499925.993013, "valor": 1.82, "unidad": "Celsius"}
+[2026-06-03 10:17:56] [ERROR VALIDACIÓN] Cámara: CAM-02 | Detalle: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-02', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing | Payload: {"sensor_id": "CAM-02", "timestamp": 1780499926.1704729, "valor": 4.86, "unidad": "Celsius"}
+[2026-06-03 10:17:58] [ERROR VALIDACIÓN] Cámara: 102 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 102, "timestamp": 1780499888.0995646, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:17:59] [ERROR VALIDACIÓN] Cámara: CAM-01 | Detalle: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-01', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing | Payload: {"sensor_id": "CAM-01", "timestamp": 1780499928.3530889, "valor": 4.79, "unidad": "Celsius"}
+[2026-06-03 10:17:59] [ERROR VALIDACIÓN] Cámara: CAM-02 | Detalle: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-02', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing | Payload: {"sensor_id": "CAM-02", "timestamp": 1780499928.5375688, "valor": 3.46, "unidad": "Celsius"}
+[2026-06-03 10:17:59] [ERROR VALIDACIÓN] Cámara: 1 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 1, "timestamp": 1780499928.7791479, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+[2026-06-03 10:18:02] [ERROR VALIDACIÓN] Cámara: CAM-01 | Detalle: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-01', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing | Payload: {"sensor_id": "CAM-01", "timestamp": 1780499930.975015, "valor": -1.4, "unidad": "Celsius"}
+[2026-06-03 10:18:02] [ERROR VALIDACIÓN] Cámara: CAM-02 | Detalle: 1 validation error for LecturaSensor
+sensor_id
+  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='CAM-02', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_parsing | Payload: {"sensor_id": "CAM-02", "timestamp": 1780499931.4037895, "valor": 5.75, "unidad": "Celsius"}
+[2026-06-03 10:18:06] [ERROR VALIDACIÓN] Cámara: 2 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 2, "timestamp": 1780499935.3110738, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:11] [ERROR VALIDACIÓN] Cámara: 102 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR_ALTA_HUMEDAD', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 102, "timestamp": 1780499900.8164747, "valor": "ERROR_SENSOR_ALTA_HUMEDAD", "unidad": "Celsius"}
+[2026-06-03 10:18:14] [ERROR VALIDACIÓN] Cámara: camara_01 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 100, "timestamp": 1780499943.699398, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:15] [ERROR VALIDACIÓN] Cámara: 2 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 2, "timestamp": 1780499944.1174154, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+[2026-06-03 10:18:17] [ERROR VALIDACIÓN] Cámara: 1 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 1, "timestamp": 1780499946.2942135, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:17] [ERROR VALIDACIÓN] Cámara: 102 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR_ALTA_HUMEDAD', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 102, "timestamp": 1780499907.357125, "valor": "ERROR_SENSOR_ALTA_HUMEDAD", "unidad": "Celsius"}
+[2026-06-03 10:18:18] [ERROR VALIDACIÓN] Cámara: 1 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 1, "timestamp": 1780499947.5352366, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:21] [ERROR VALIDACIÓN] Cámara: 101 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR_ALTA_HUMEDAD', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 101, "timestamp": 1780499910.6384623, "valor": "ERROR_SENSOR_ALTA_HUMEDAD", "unidad": "Celsius"}
+[2026-06-03 10:18:27] [ERROR VALIDACIÓN] Cámara: 101 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR_ALTA_HUMEDAD', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 101, "timestamp": 1780499917.5757701, "valor": "ERROR_SENSOR_ALTA_HUMEDAD", "unidad": "Celsius"}
+[2026-06-03 10:18:28] [ERROR VALIDACIÓN] Cámara: camara_01 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 178, "timestamp": 1780499908.1097784, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:28] [ERROR VALIDACIÓN] Cámara: 2 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 2, "timestamp": 1780499957.517211, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:30] [ERROR VALIDACIÓN] Cámara: 1 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 1, "timestamp": 1780499959.729368, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+[2026-06-03 10:18:31] [ERROR VALIDACIÓN] Cámara: 2 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='Error_de_Sensor', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 2, "timestamp": 1780499960.2328906, "valor": "Error_de_Sensor", "unidad": "Celsius"}
+[2026-06-03 10:18:35] [ERROR VALIDACIÓN] Cámara: camara_01 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_ANOMALO', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 957, "timestamp": 1780499915.0000732, "valor": "ERROR_ANOMALO", "unidad": "Celsius"}
+[2026-06-03 10:18:37] [ERROR VALIDACIÓN] Cámara: camara_02 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 101, "timestamp": 1780499966.89764, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:39] [ERROR VALIDACIÓN] Cámara: 1 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 1, "timestamp": 1780499968.4411805, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:40] [ERROR VALIDACIÓN] Cámara: camara_02 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 948, "timestamp": 1780499920.1943092, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:40] [ERROR VALIDACIÓN] Cámara: 102 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 102, "timestamp": 1780499930.4075499, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:43] [ERROR VALIDACIÓN] Cámara: 1 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='Error_de_Sensor', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 1, "timestamp": 1780499972.5207486, "valor": "Error_de_Sensor", "unidad": "Celsius"}
+[2026-06-03 10:18:44] [ERROR VALIDACIÓN] Cámara: 102 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 102, "timestamp": 1780499933.714172, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:45] [ERROR VALIDACIÓN] Cámara: 2 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 2, "timestamp": 1780499975.0191228, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+[2026-06-03 10:18:50] [ERROR VALIDACIÓN] Cámara: 2 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 2, "timestamp": 1780499979.4311173, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:52] [ERROR VALIDACIÓN] Cámara: camara_01 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 626, "timestamp": 1780499932.165148, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:18:54] [ERROR VALIDACIÓN] Cámara: camara_02 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_ANOMALO', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 180, "timestamp": 1780499933.8352325, "valor": "ERROR_ANOMALO", "unidad": "Celsius"}
+[2026-06-03 10:18:55] [ERROR VALIDACIÓN] Cámara: 2 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='Error_de_Sensor', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 2, "timestamp": 1780499984.8019176, "valor": "Error_de_Sensor", "unidad": "Celsius"}
+[2026-06-03 10:19:01] [ERROR VALIDACIÓN] Cámara: 1 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 1, "timestamp": 1780499990.703078, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:19:04] [ERROR VALIDACIÓN] Cámara: camara_02 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 285, "timestamp": 1780499944.0188491, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:19:08] [ERROR VALIDACIÓN] Cámara: 1 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 1, "timestamp": 1780499997.0968919, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:19:12] [ERROR VALIDACIÓN] Cámara: 2 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 2, "timestamp": 1780500001.7550936, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:19:12] [ERROR VALIDACIÓN] Cámara: camara_01 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='CORRUPTO', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 100, "timestamp": 1780500002.2101653, "valor": "CORRUPTO", "unidad": "Celsius"}
+[2026-06-03 10:19:12] [ERROR VALIDACIÓN] Cámara: camara_01 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_ANOMALO', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 958, "timestamp": 1780499952.724272, "valor": "ERROR_ANOMALO", "unidad": "Celsius"}
+[2026-06-03 10:19:16] [ERROR VALIDACIÓN] Cámara: camara_01 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 372, "timestamp": 1780499956.1906085, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:19:17] [ERROR VALIDACIÓN] Cámara: 2 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 2, "timestamp": 1780500006.3190367, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+[2026-06-03 10:19:22] [ERROR VALIDACIÓN] Cámara: camara_02 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 101, "timestamp": 1780500011.8369548, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:19:25] [ERROR VALIDACIÓN] Cámara: 1 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 1, "timestamp": 1780500014.4070444, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:19:26] [ERROR VALIDACIÓN] Cámara: 101 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 101, "timestamp": 1780499976.0173676, "valor": 150.0, "unidad": "Celsius"}
+[2026-06-03 10:19:32] [ERROR VALIDACIÓN] Cámara: 101 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR_ALTA_HUMEDAD', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 101, "timestamp": 1780499982.3750155, "valor": "ERROR_SENSOR_ALTA_HUMEDAD", "unidad": "Celsius"}
+[2026-06-03 10:19:33] [ERROR VALIDACIÓN] Cámara: 1 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='ERROR_SENSOR', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing | Payload: {"sensor_id": 1, "timestamp": 1780500023.1710436, "valor": "ERROR_SENSOR", "unidad": "Celsius"}
+[2026-06-03 10:19:36] [ERROR VALIDACIÓN] Cámara: 2 | Detalle: 1 validation error for LecturaSensor
+valor
+  Input should be less than or equal to 100 [type=less_than_equal, input_value=150.0, input_type=float]
+    For further information visit https://errors.pydantic.dev/2.13/v/less_than_equal | Payload: {"sensor_id": 2, "timestamp": 1780500025.3491697, "valor": 150.0, "unidad": "Celsius"}
